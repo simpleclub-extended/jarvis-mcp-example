@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"jarvis-stage": {
+			"url": "https://api.stage.jarvis.simpleclub.com/mcp",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
